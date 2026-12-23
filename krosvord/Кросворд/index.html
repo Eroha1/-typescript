@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crossword Editor</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <template id="word-selector-dialog">
+      <div class="dialog-overlay">
+        <div class="dialog" role="dialog" aria-modal="true" aria-label="Разместить слово">
+          <h3>Разместить слово</h3>
+          <select id="dialog-word-select" aria-label="Слово">
+            <option value="">-- Выберите слово из списка --</option>
+          </select>
+          <div class="orientation-buttons">
+            <button type="button" id="orientation-horizontal" class="orientation-btn">Горизонтально →</button>
+            <button type="button" id="orientation-vertical" class="orientation-btn">Вертикально ↓</button>
+          </div>
+          <div class="dialog-buttons">
+            <button type="button" id="dialog-cancel" class="dialog-btn cancel">Отмена</button>
+          </div>
+        </div>
+      </div>
+    </template>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

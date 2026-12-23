@@ -1,0 +1,17 @@
+{
+  "name": "i24s0214",
+  "private": true,
+  "workspaces": [
+    "Кросворд"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace crossword --",
+    "start": "npm run dev --workspace crossword --",
+    "build": "npm run build --workspace crossword",
+    "preview": "npm run preview --workspace crossword --",
+    "test": "npm run test --workspace crossword"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
